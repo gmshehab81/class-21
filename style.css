@@ -1,0 +1,43 @@
+h2{
+    color: brown;
+    background-color: cadetblue;
+}
+h3{
+    color: tomato;
+}
+h4{
+    color: red;
+}
+#sec{
+    color: green;
+}
+.thr{
+    color: rgb(2, 21, 56);
+}
+.gd{
+    color: deeppink;
+}
+.ex{
+    background-color: skyblue;
+    color: red;
+}
+.as{
+    color: blue;
+   
+}
+.c1{
+    background-color: SlateBlue;
+    color: blue;
+}
+.c2{
+    background-color: rgb(161, 149, 132);
+    color: rgb(238, 235, 24);
+}
+.c3{
+    background-color: #ff6347 ;
+    color: #9fb240;
+}
+.c4{
+    background-color: hsl(0, 100%, 50%) ;
+    color: ;
+}

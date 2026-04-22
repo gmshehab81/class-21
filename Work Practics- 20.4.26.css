@@ -1,0 +1,30 @@
+h3{
+    color: tomato;
+    background-color: lightseagreen;
+}
+#id-1{
+    color: aqua;
+}
+.cla-1{
+    color: red;
+}
+.va{
+    color: green;
+    background-color: cornflowerblue;
+}
+.ex{
+    color: red;
+    background-color: black;
+}
+.c-1{
+    color: Tomato;
+}
+.c-2{
+    color: rgb(242, 99, 186);
+}
+.c-3{
+    color: #ffb416;
+}
+.c-4{
+    color: hsl(0, 100%, 50%);
+}
